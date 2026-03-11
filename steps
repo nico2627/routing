@@ -29,8 +29,8 @@ go to each router > config > RIP > add all networks like
 192.168.1.0
 .
 .
-.
 
+show ip route
 
 
 
