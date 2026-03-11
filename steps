@@ -1,0 +1,37 @@
+3 1841 router 
+3 2960-24TT switch 
+3 pc each 
+
+router 0 > physical > turn of cpu > add WIC-1T(do for all routers)
+
+connect routers 
+s 0/0/0 - s0/0/0
+s 0/1/0 s0/0/0
+
+connect all pc
+
+router > config > fastethernet0/0 > ip 192.168.1.1
+router > config > fastethernet0/0 > ip 192.168.2.1
+router > config > fastethernet0/0 > ip 192.168.3.1
+
+pc0 > desktop > ipconfig > sett ip 192.168.1.2
+default gateway - same as router ip 192.168.1.1
+do this for all pc 
+
+go to router0 > config > serial0/0/0 ip 10.0.0.1 > (port on) 
+      router1 > config > serial0/0/0 ip 10.0.0.2 
+      router1 > config > serial0/1/0 ip 11.0.0.1
+      router1 > config > serial0/0/0 ip 11.0.0.2
+
+go to each router > config > RIP > add all networks like 
+10.0.0.0
+11.0.0.
+192.168.1.0
+.
+.
+.
+
+
+
+
+
